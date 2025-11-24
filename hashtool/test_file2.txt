@@ -1,0 +1,4 @@
+echo "This is a test file for data integrity checking." > test_file2.txt
+
+# Compare the two files
+python file_hash_tool.py compare test_file.txt test_file2.txt
